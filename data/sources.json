@@ -1,0 +1,26 @@
+[
+  {
+    "id": "handbook",
+    "kind": "markdown",
+    "path": "handbook.md",
+    "version": "2026-05-01"
+  },
+  {
+    "id": "faq",
+    "kind": "faq",
+    "path": "faq.json",
+    "version": "2026-05-20"
+  },
+  {
+    "id": "wiki",
+    "kind": "html",
+    "path": "wiki.html",
+    "version": "2026-04-15"
+  },
+  {
+    "id": "policies",
+    "kind": "text",
+    "path": "policies.txt",
+    "version": "2023-01-10"
+  }
+]

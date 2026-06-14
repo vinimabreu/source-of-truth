@@ -1,0 +1,5 @@
+Section: Data retention
+Deleted files are kept for 7 days before they are permanently removed from our servers.
+
+Section: Acceptable use
+Accounts used for sending spam are suspended without notice.

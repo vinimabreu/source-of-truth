@@ -1,0 +1,18 @@
+[
+  {
+    "q": "What is the refund window?",
+    "a": "Refunds are available within 14 days of the purchase date."
+  },
+  {
+    "q": "Do you support single sign-on?",
+    "a": "Yes, SSO is included on the Business plan."
+  },
+  {
+    "q": "Is the product available in the EU?",
+    "a": "The product is not offered in the EU at this time."
+  },
+  {
+    "q": "How do I contact support?",
+    "a": "Email support@example.com and the team will reply within one business day."
+  }
+]

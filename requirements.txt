@@ -1,0 +1,7 @@
+# The pipeline and its tests run on the Python standard library alone:
+# no vector database, no embeddings server, no API key. The only extras are
+# optional, and the offline path never touches them.
+
+anthropic>=0.40   # only for `ask --claude` (fluent grounded synthesis)
+# matplotlib      # only to regenerate docs/architecture.png
+# pytest          # optional; each test file also runs directly with `python tests/<file>.py`

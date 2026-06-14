@@ -1,0 +1,132 @@
+{
+  "as_of": "2026-06-14",
+  "freshness_days": 365,
+  "sources": [
+    {
+      "id": "handbook",
+      "version": "2026-05-01",
+      "stale": false
+    },
+    {
+      "id": "faq",
+      "version": "2026-05-20",
+      "stale": false
+    },
+    {
+      "id": "wiki",
+      "version": "2026-04-15",
+      "stale": false
+    },
+    {
+      "id": "policies",
+      "version": "2023-01-10",
+      "stale": true
+    }
+  ],
+  "value_conflicts": [
+    {
+      "topic": "refund window",
+      "sources": [
+        "handbook",
+        "faq"
+      ],
+      "values": [
+        "30",
+        "14"
+      ]
+    },
+    {
+      "topic": "team plan pricing",
+      "sources": [
+        "handbook",
+        "wiki"
+      ],
+      "values": [
+        "10",
+        "8"
+      ]
+    }
+  ],
+  "semantic_conflicts": [
+    {
+      "topic": "availability in the EU",
+      "sources": [
+        "handbook",
+        "faq"
+      ],
+      "note": "no shared number, so the deterministic rule cannot see it; the model layer is"
+    }
+  ],
+  "duplicates": [
+    {
+      "topic": "data export",
+      "sources": [
+        "handbook",
+        "wiki"
+      ]
+    }
+  ],
+  "stale_sources": [
+    "policies"
+  ],
+  "answerable": [
+    {
+      "q": "What is the refund window?",
+      "sources": [
+        "handbook",
+        "faq"
+      ],
+      "conflicted": true
+    },
+    {
+      "q": "How much is the Team plan per user?",
+      "sources": [
+        "handbook",
+        "wiki"
+      ],
+      "conflicted": true
+    },
+    {
+      "q": "Is single sign-on supported?",
+      "sources": [
+        "handbook",
+        "faq"
+      ],
+      "conflicted": false
+    },
+    {
+      "q": "How long are deleted files kept?",
+      "sources": [
+        "policies"
+      ],
+      "conflicted": false,
+      "stale": true
+    },
+    {
+      "q": "How do I contact support?",
+      "sources": [
+        "faq"
+      ],
+      "conflicted": false
+    },
+    {
+      "q": "SAML",
+      "sources": [
+        "handbook"
+      ],
+      "conflicted": false
+    },
+    {
+      "q": "retention",
+      "sources": [
+        "policies"
+      ],
+      "conflicted": false,
+      "stale": true
+    }
+  ],
+  "abstain": [
+    "What is your stock price?",
+    "Is there an Android app?"
+  ]
+}
